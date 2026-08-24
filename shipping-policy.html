@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping and Delivery Policy | Nova Nest Care</title>
+    <link rel="icon" href="./favrb.png" type="image/png">
+    <meta name="description" content="Learn how Nova Nest Care processes orders, verifies prescriptions, coordinates shipping, shares tracking, and handles delivery issues.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .site-header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-top-bar {
+            background: #0E2D52;
+            color: white;
+            padding: 8px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .header-top-bar a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .header-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .site-logo {
+            height: 75px;
+        }
+
+        .main-navigation ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .main-navigation a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .main-navigation a:hover {
+            color: #0E2D52;
+        }
+
+        .page-hero {
+            background: linear-gradient(rgba(14, 45, 82, 0.82), rgba(14, 45, 82, 0.82)), url('amain.jpg') center/cover no-repeat;
+            color: white;
+            padding: 110px 0;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .policy-wrapper {
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .toc-sidebar {
+            background: white;
+            border-radius: 10px;
+            padding: 30px 25px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+            position: sticky;
+            top: 30px;
+        }
+
+        .toc-title {
+            color: #0E2D52;
+            font-weight: 700;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #0E2D52;
+            padding-bottom: 10px;
+        }
+
+        .toc-list {
+            list-style: none;
+        }
+
+        .toc-list li {
+            margin-bottom: 10px;
+        }
+
+        .toc-list a {
+            text-decoration: none;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        .policy-section {
+            background: white;
+            border-radius: 10px;
+            padding: 45px 50px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .policy-section h2 {
+            color: #0E2D52;
+            margin-bottom: 20px;
+        }
+
+        .policy-section p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .highlight-box {
+            background: #eef5ff;
+            border-left: 4px solid #0E2D52;
+            padding: 18px 22px;
+            margin: 20px 0;
+        }
+
+        .site-footer {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 60px 0 20px;
+        }
+
+        .footer-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-title {
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links a {
+            color: #bdc3c7;
+            text-decoration: none;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 900px) {
+            .policy-wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-main {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .policy-section {
+                padding: 30px 20px;
+            }
+        }
+    
+        /* Shared mobile navigation */
+        .mobile-menu-btn {
+            display: none;
+        }
+        @media (max-width: 768px) {
+            .header-content,
+            .header-main {
+                position: relative;
+                flex-direction: row !important;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+            }
+
+            .logo,
+            .site-logo {
+                max-height: 58px;
+            }
+
+            .mobile-menu-btn {
+                display: inline-flex !important;
+                align-items: center;
+                justify-content: center;
+                width: 44px;
+                height: 44px;
+                border: 1px solid #d8e0ea;
+                border-radius: 6px;
+                background: #fff;
+                color: #0E2D52;
+                font-size: 1.6rem;
+                line-height: 1;
+                cursor: pointer;
+                z-index: 1001;
+            }
+
+            .main-nav,
+            .main-navigation {
+                position: fixed;
+                top: 0;
+                right: -82vw;
+                width: min(82vw, 320px);
+                height: 100vh;
+                background: #fff;
+                box-shadow: -8px 0 24px rgba(14, 45, 82, 0.16);
+                padding: 92px 24px 28px;
+                transition: right 0.3s ease;
+                z-index: 1000;
+                overflow-y: auto;
+            }
+
+            .main-nav.active,
+            .main-navigation.active {
+                right: 0;
+            }
+
+            .main-nav ul,
+            .main-navigation ul {
+                display: flex;
+                flex-direction: column !important;
+                align-items: stretch;
+                justify-content: flex-start;
+                gap: 0;
+                flex-wrap: nowrap !important;
+                list-style: none;
+            }
+
+            .main-nav li,
+            .main-navigation li {
+                width: 100%;
+            }
+
+            .main-nav a,
+            .main-navigation a {
+                display: block;
+                padding: 15px 0;
+                border-bottom: 1px solid #edf1f5;
+                color: #24384f;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-top-bar">
+        Questions? Cevery: <a href="tel:+14435297329">+1 (443) 529-7329</a>
+    </div>
+    <div class="page-container header-main">
+        <a href="index.html"><img src="./final.png" class="site-logo" alt="Nova Nest Care logo"></a>
+        <button class="mobile-menu-btn" id="menuToggle" type="button" aria-label="Open or close site navigation">☰</button>
+            <nav class="main-navigation" id="mainNav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="prescription.html">Upload Prescription</a></li>
+                <li><a href="about.html">About Nova Nest Care</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="page-container">
+        <h1 class="hero-title">Shipping and Delivery Policy</h1>
+        <p class="hero-subtitle">Learn how Nova Nest Care reviews documentation, prepares eligible orders, shares tracking, and responds to delivery issues.</p>
+    </div>
+</section>
+
+<main class="page-container">
+    <div class="policy-wrapper">
+
+        <aside class="toc-sidebar">
+            <div class="toc-title">Policy Sections</div>
+            <ul class="toc-list">
+                <li><a href="#processing">1. Order Processing</a></li>
+                <li><a href="#shipping">2. Shipping Time</a></li>
+                <li><a href="#tracking">3. Tracking</a></li>
+                <li><a href="#delays">4. Delays</a></li>
+                <li><a href="#contact">5. Contact</a></li>
+            </ul>
+        </aside>
+
+        <div>
+
+            <div class="policy-section" id="processing">
+                <h2>1. Order Processing</h2>
+                <p>Orders genereveryy move into processing within <strong>3 business days</strong> after verification of prescription,
+                    insurance, and product availability.</p>
+                <div class="highlight-box">
+                    Weekend and holiday requests are reviewed on the next business day.
+                </div>
+            </div>
+
+            <div class="policy-section" id="shipping">
+                <h2>2. Shipping Time</h2>
+                <p>Delivery timing depends on item availability, destination, carrier performance, and any payer requirements still pending.</p>
+                <p>Most standard shipments arrive within <strong>7 business days</strong> after dispatch.
+                    Expedited shipping options may be available upon request.</p>
+            </div>
+
+            <div class="policy-section" id="tracking">
+                <h2>3. Order Tracking</h2>
+                <p>When tracking is available, Nova Nest Care shares shipment details by email, phone, or another contact method on file.</p>
+                <p>Use the tracking information to follow carrier scans and estimated delivery updates.</p>
+            </div>
+
+            <div class="policy-section" id="delays">
+                <h2>4. Delays & Issues</h2>
+                <p>Delivery delays may happen because of:</p>
+                <ul>
+                    <li>Incomplete or inaccurate delivery details</li>
+                    <li>Pending insurance or prescription review</li>
+                    <li>Carrier weather, routing, or service interruptions</li>
+                </ul>
+                <p>Carrier delays are outside our control, but our team will help review the situation and share available updates.</p>
+            </div>
+
+            <div class="policy-section" id="contact">
+                <h2>5. Contact Us</h2>
+                <p>For shipping questions, reach Nova Nest Care here:</p>
+                <ul>
+                    <li><strong>Phone:</strong> +1 (443) 529-7329</li>
+                    <li><strong>Email:</strong> support@novanestcare.com</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</main>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="page-container">
+            <div class="footer-columns">
+                <div>
+                    <h3 class="footer-title">About Nova Nest Care</h3>
+                    <p>Nova Nest Care helps patients access orthopedic supports, mobility products, and service guidance from one attentive team.</p> <br>
+                    <p>Trusted provider of high-quality medical braces and supplies. We offer reliable solutions to
+                        support your health and wellness needs.</p>
+                </div>
+                <div>
+                    <h3 class="footer-title">Site Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="prescription.html">Upload Prescription</a></li>
+                        <li><a href="about.html">About Nova Nest Care</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Policies</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms-and-condition.html">Terms &amp; Conditions</a></li>
+                        <li><a href="refund-and-return-policy.html">Refund &amp; Return Policy</a></li>
+                        <li><a href="shipping-policy.html">Shipping and Delivery Policy</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Reach Nova Nest Care</h3>
+                    <p>
+                        <strong>Address:</strong> 849 Fairmount Ave Suite 200 T16 Towson MD<br><br>
+                        <strong>Phone:</strong> <a href="tel:+14435297329" style="color:white; text-decoration:none;">+1 (443) 529-7329</a><br><br>
+                        <strong>Email:</strong> <a href="mailto:support@novanestcare.com"
+                            style="color:white; text-decoration:none;">support@novanestcare.com</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nova Nest Care. All Rights Reserved.
+                    <a href="privacy-policy.html">Privacy Policy</a> |
+                    <a href="terms-and-condition.html">Terms &amp; Conditions</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared mobile menu script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuToggle = document.getElementById('menuToggle');
+            const mainNav = document.getElementById('mainNav');
+
+            if (!menuToggle || !mainNav) return;
+
+            menuToggle.addEventListener('click', function () {
+                mainNav.classList.toggle('active');
+            });
+
+            document.addEventListener('click', function (event) {
+                if (!mainNav.contains(event.target) && !menuToggle.contains(event.target)) {
+                    mainNav.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+

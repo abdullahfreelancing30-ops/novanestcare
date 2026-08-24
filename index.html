@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Nest Care | Orthopedic Braces and Home Support</title>
+    <link rel="icon" href="./favrb.png" type="image/png">
+    <meta name="description" content="Browse Nova Nest Care for physician-guided orthopedic braces, mobility support, prescription uploads, and caring equipment service.">
+
+    <!-- Simple, Original CSS -->
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+
+
+        .page-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #0E2D52;
+            /* Primary blue */
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #1a4a7a;
+        }
+
+        .section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            color: #0E2D52;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2.5rem;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Header */
+        .main-header {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-top {
+            background-color: #0E2D52;
+            color: white;
+            padding: 8px 0;
+            font-size: 0.9rem;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            max-height: 75px;
+            width: auto;
+        }
+
+        .main-nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        .main-nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            padding: 10px 15px;
+            display: block;
+        }
+
+        .main-nav a:hover {
+            color: #0E2D52;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Hero */
+        .hero {
+            background-color: #02b2a931;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.55rem;
+            font-weight: 800;
+            color: #0E2D52;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #555;
+            margin: 0 auto 2rem;
+        }
+
+        /* Product Showcase */
+        .product-showcase {
+            background-color: #f8f9fa;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            color: #0E2D52;
+            margin-bottom: 10px;
+        }
+
+        .product-info p {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        /* Trust Section */
+        .trust-section {
+            background: linear-gradient(135deg, #0E2D52 0%, #00587f 100%);
+            color: white;
+        }
+
+        .trust-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .trust-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .trust-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .trust-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 60px 0 20px;
+            margin-top: 20px;
+        }
+
+        .footer-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-title {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #bdc3c7;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #34495e;
+            color: #95a5a6;
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom a {
+            color: #bdc3c7;
+            text-decoration: none;
+        }
+
+        .footer-bottom a:hover {
+            color: white;
+        }
+
+
+
+        /* Container */
+        #whatsapp-container {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 99999;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Ceveryout (text + arrow) */
+        .whatsapp-ceveryout {
+            display: flex;
+            align-items: center;
+            background: #ffffff;
+            color: #25d366;
+            font-weight: 600;
+            font-size: 15px;
+            border-radius: 30px;
+            padding: 6px 14px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            animation: bounce 2.5s infinite;
+            cursor: default;
+        }
+
+        /* Arrow shape */
+        .arrow-right {
+            width: 0;
+            height: 0;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+            border-left: 10px solid #ffffff;
+            margin-left: 6px;
+            position: relative;
+        }
+
+        /* WhatsApp Icon */
+        .whatsapp-icon {
+            width: 55px;
+            height: 55px;
+            background: #25d366;
+            border-radius: 50%;
+            padding: 10px;
+            transition: transform 0.3s ease, background 0.3s ease;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .whatsapp-icon:hover {
+            transform: scale(1.1);
+            background: #1ebe57;
+        }
+
+        /* Simple bounce to attract attention */
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-4px);
+            }
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 600px) {
+            #whatsapp-container {
+                bottom: 15px;
+                right: 15px;
+                gap: 8px;
+            }
+
+            .whatsapp-icon {
+                width: 45px;
+                height: 45px;
+                padding: 8px;
+            }
+
+            .whatsapp-ceveryout {
+                font-size: 13px;
+                padding: 5px 10px;
+            }
+
+            .arrow-right {
+                border-top-width: 5px;
+                border-bottom-width: 5px;
+                border-left-width: 8px;
+            }
+        }
+
+        /* Shared mobile navigation */
+        .mobile-menu-btn {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+
+            .header-content,
+            .header-main {
+                position: relative;
+                flex-direction: row !important;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+            }
+
+            .logo,
+            .site-logo {
+                max-height: 58px;
+            }
+
+            .mobile-menu-btn {
+                display: inline-flex !important;
+                align-items: center;
+                justify-content: center;
+                width: 44px;
+                height: 44px;
+                border: 1px solid #d8e0ea;
+                border-radius: 6px;
+                background: #fff;
+                color: #0E2D52;
+                font-size: 1.6rem;
+                line-height: 1;
+                cursor: pointer;
+                z-index: 1001;
+            }
+
+            .main-nav,
+            .main-navigation {
+                position: fixed;
+                top: 0;
+                right: -82vw;
+                width: min(82vw, 320px);
+                height: 100vh;
+                background: #fff;
+                box-shadow: -8px 0 24px rgba(14, 45, 82, 0.16);
+                padding: 92px 24px 28px;
+                transition: right 0.3s ease;
+                z-index: 1000;
+                overflow-y: auto;
+            }
+
+            .main-nav.active,
+            .main-navigation.active {
+                right: 0;
+            }
+
+            .main-nav ul,
+            .main-navigation ul {
+                display: flex;
+                flex-direction: column !important;
+                align-items: stretch;
+                justify-content: flex-start;
+                gap: 0;
+                flex-wrap: nowrap !important;
+                list-style: none;
+            }
+
+            .main-nav li,
+            .main-navigation li {
+                width: 100%;
+            }
+
+            .main-nav a,
+            .main-navigation a {
+                display: block;
+                padding: 15px 0;
+                border-bottom: 1px solid #edf1f5;
+                color: #24384f;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Floating WhatsApp Icon with Arrow and Message -->
+    <div id="whatsapp-container">
+        <div class="whatsapp-ceveryout">
+            <span class="whatsapp-text">Send a message</span>
+            <div class="arrow-right"></div>
+        </div>
+
+        <a href="https://api.whatsapp.com/send/?phone=%2B14435297329&text&type=phone_number&app_absent=0"
+            target="_blank" title="Message Nova Nest Care on WhatsApp">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp messaging icon"
+                class="whatsapp-icon">
+        </a>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container text-center">
+                <span style="font-weight: 500;">Questions? Cevery: <a href="tel:+14435297329"
+                        style="color:white; text-decoration:none;">+1 (443) 529-7329</a></span>
+            </div>
+        </div>
+        <div class="container header-content">
+            <a href="/">
+                <img src="./final.png" alt="Nova Nest Care logo" class="logo">
+            </a>
+            <button class="mobile-menu-btn" id="menuToggle" type="button" aria-label="Open or close site navigation">☰</button>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="prescription.html">Upload Prescription</a></li>
+                    <li><a href="about.html">About Nova Nest Care</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero section">
+        <div class="container">
+            <h1>Orthopedic Support Made Easier to Access</h1>
+            <p style="font-size: 1.5rem; margin-bottom: 5px;">Providing dependable medical solutions with care and
+                confidence. Shop premium orthopedic braces and healthcare essentials tailored for everyday support. We
+                work with physician prescriptions and insurance providers where applicable.</p>
+            <p style="margin-bottom: 8px;"></p>
+            <a href="products.html" class="btn">Browse Support Products</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title text-center">Featured Support Categories</h2>
+            <p class="section-subtitle text-center">We are a trusted supplier for back and knee braces,
+                accepting assignment to minimize your out-of-pocket costs.</p>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="backrb.png" alt="Back support brace product" class="product-img">
+                    <div class="product-info">
+                        <h3>Back Braces</h3>
+                        <p>Our durable back braces provide support and stability, helping you manage pain and improve
+                            mobility.</p>
+                        <a href="back-braces.html" class="btn">View Details</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="kneerb.png" alt="Range-of-motion knee brace for controlled flexion and extension" class="product-img">
+                    <div class="product-info">
+                        <h3>Knee Braces</h3>
+                        <p>Knee supports designed to help control motion, reduce strain, and protect recovery progress.</p>
+                        <a href="knee-braces.html" class="btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Products -->
+    <section class="section product-showcase">
+        <div class="container">
+            <h2 class="section-title text-center">Braces and Supports by Body Area</h2>
+            <p class="section-subtitle text-center">A full range of quality medical devices for foot, ankle, shoulder,
+                elbow, and wrist support.</p>
+            <div class="product-grid">
+                <!-- Repeat this card for each product category -->
+                <div class="product-card">
+                    <img src="footrb.png" alt="Foot support brace product" class="product-img">
+                    <div class="product-info">
+                        <h3>Foot Braces</h3>
+                        <a href="foot-products.html" class="btn">Browse</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="anklerb.png" alt="Ankle support brace product" class="product-img">
+                    <div class="product-info">
+                        <h3>Ankle Braces</h3>
+                        <a href="ankle-products.html" class="btn">Browse</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="shoulderrb.png" alt="Shoulder support product" class="product-img">
+                    <div class="product-info">
+                        <h3>Shoulder Products</h3>
+                        <a href="shoulder-products.html" class="btn">Browse</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="elbowrb.png" alt="Elbow brace support product" class="product-img">
+                    <div class="product-info">
+                        <h3>Elbow Products</h3>
+                        <a href="elbow-products.html" class="btn">Browse</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="backrb.png" alt="Back support brace product" class="product-img">
+                    <div class="product-info">
+                        <h3>Back Braces</h3>
+                        <a href="back-braces.html" class="btn">Browse</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="wristrb.png" alt="Wrist support brace product" class="product-img">
+                    <div class="product-info">
+                        <h3>Wrist Products</h3>
+                        <a href="wrist-products.html" class="btn">Browse</a>
+                    </div>
+                </div>
+                <!-- Add more as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust / HIPAA Section -->
+    <!-- <section class="section trust-section">
+        <div class="container">
+            <div class="trust-content">
+                <div class="trust-image">
+                    <img src="hipa.jpg" alt="Secure health information handling illustration">
+                </div>
+                <div class="trust-text">
+                    <h2 class="section-title" style="color: white;">We Are HIPAA Compliant.</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">Your privacy and security are our top priority.
+                        Our systems are fully HIPAA compliant, ensuring that every your personal health information is
+                        protected with the highest standards of confidentiality and care.</p>
+                    <p style="font-size: 1.1rem;">Trust us to handle your medical needs with the professionalism and
+                        security you deserve.</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="page-container">
+            <div class="footer-columns">
+                <div>
+                    <h3 class="footer-title">About Nova Nest Care</h3>
+                    <p>Nova Nest Care helps patients access orthopedic supports, mobility products, and service guidance from one attentive team.</p> <br>
+                    <p>Trusted provider of high-quality medical braces and supplies. We offer reliable solutions to
+                        support your health and wellness needs.</p>
+                </div>
+                <div>
+                    <h3 class="footer-title">Site Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="prescription.html">Upload Prescription</a></li>
+                        <li><a href="about.html">About Nova Nest Care</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Policies</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms-and-condition.html">Terms &amp; Conditions</a></li>
+                        <li><a href="refund-and-return-policy.html">Refund &amp; Return Policy</a></li>
+                        <li><a href="shipping-policy.html">Shipping and Delivery Policy</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Reach Nova Nest Care</h3>
+                    <p>
+                        <strong>Address:</strong> 849 Fairmount Ave Suite 200 T16 Towson MD<br><br>
+                        <strong>Phone:</strong> <a href="tel:+14435297329" style="color:white; text-decoration:none;">+1 (443) 529-7329</a><br><br>
+                        <strong>Email:</strong> <a href="mailto:support@novanestcare.com"
+                            style="color:white; text-decoration:none;">support@novanestcare.com</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nova Nest Care. All Rights Reserved.
+                    <a href="privacy-policy.html">Privacy Policy</a> |
+                    <a href="terms-and-condition.html">Terms &amp; Conditions</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript for Mobile Menu -->
+    <script>
+
+
+        // Optional: Add fade-in animation for smooth appearance
+        window.addEventListener('load', () => {
+            const icon = document.getElementById('whatsapp-float');
+            icon.style.opacity = '1';
+        });
+    </script>
+    <!-- Shared mobile menu script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuToggle = document.getElementById('menuToggle');
+            const mainNav = document.getElementById('mainNav');
+
+            if (!menuToggle || !mainNav) return;
+
+            menuToggle.addEventListener('click', function () {
+                mainNav.classList.toggle('active');
+            });
+
+            document.addEventListener('click', function (event) {
+                if (!mainNav.contains(event.target) && !menuToggle.contains(event.target)) {
+                    mainNav.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

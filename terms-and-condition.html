@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms and Conditions | Nova Nest Care</title>
+    <link rel="icon" href="./favrb.png" type="image/png">
+    <meta name="description" content="Read the Nova Nest Care terms for website use, orders, insurance billing, product information, privacy, and customer responsibilities.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .site-header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-top-bar {
+            background: #0E2D52;
+            color: white;
+            padding: 8px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .header-top-bar a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .header-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .site-logo {
+            height: 75px;
+        }
+
+        .main-navigation ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .main-navigation a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            padding: 5px 0;
+            transition: color 0.3s;
+        }
+
+        .main-navigation a:hover,
+        .main-navigation a.active {
+            color: #0E2D52;
+        }
+
+        /* Hero */
+        .page-hero {
+            position: relative;
+            background: linear-gradient(rgba(14, 45, 82, 0.82), rgba(14, 45, 82, 0.82)), url('amain.jpg') center/cover no-repeat;
+            color: white;
+            padding: 110px 0;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        .hero-breadcrumb {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            opacity: 0.75;
+        }
+
+        .hero-breadcrumb a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero-breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        /* Content */
+        .policy-wrapper {
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            gap: 40px;
+            margin: 0 0 60px 0;
+            align-items: start;
+        }
+
+        .toc-sidebar {
+            background: white;
+            border-radius: 10px;
+            padding: 30px 25px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+            position: sticky;
+            top: 30px;
+        }
+
+        .toc-title {
+            color: #0E2D52;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #0E2D52;
+        }
+
+        .toc-list {
+            list-style: none;
+        }
+
+        .toc-list li {
+            margin-bottom: 10px;
+        }
+
+        .toc-list a {
+            color: #555;
+            text-decoration: none;
+            font-size: 0.92rem;
+            transition: color 0.2s;
+            display: block;
+            padding: 4px 0 4px 10px;
+            border-left: 2px solid transparent;
+        }
+
+        .toc-list a:hover {
+            color: #0E2D52;
+            border-left-color: #0E2D52;
+        }
+
+        .last-updated {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            font-size: 0.82rem;
+            color: #888;
+        }
+
+        .policy-section {
+            background: white;
+            border-radius: 10px;
+            padding: 45px 50px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .policy-section h2 {
+            color: #0E2D52;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #e8f0fb;
+        }
+
+        .policy-section p {
+            font-size: 1rem;
+            color: #444;
+            line-height: 1.85;
+            margin-bottom: 15px;
+        }
+
+        .policy-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-section ul,
+        .policy-section ol {
+            padding-left: 22px;
+            margin: 10px 0 15px;
+        }
+
+        .policy-section li {
+            font-size: 1rem;
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 6px;
+        }
+
+        .policy-section strong {
+            color: #0E2D52;
+        }
+
+        .highlight-box {
+            background: #eef5ff;
+            border-left: 4px solid #0E2D52;
+            border-radius: 0 8px 8px 0;
+            padding: 18px 22px;
+            margin: 20px 0;
+            font-size: 0.97rem;
+            color: #333;
+            line-height: 1.7;
+        }
+        /* Footer */
+        .site-footer {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 60px 0 20px;
+            margin-top: 20px;
+        }
+
+        .footer-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-title {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #bdc3c7;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #34495e;
+            color: #95a5a6;
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom a {
+            color: #bdc3c7;
+            text-decoration: none;
+        }
+
+        .footer-bottom a:hover {
+            color: white;
+        }
+
+
+
+        /* WhatsApp */
+        #whatsapp-container {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .whatsapp-ceveryout {
+            display: flex;
+            align-items: center;
+            background: white;
+            color: #25d366;
+            font-weight: 600;
+            font-size: 15px;
+            border-radius: 30px;
+            padding: 6px 14px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            animation: bounce 2.5s infinite;
+        }
+
+        .arrow-right {
+            width: 0;
+            height: 0;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+            border-left: 10px solid white;
+            margin-left: 6px;
+        }
+
+        .whatsapp-icon {
+            width: 55px;
+            height: 55px;
+            background: #25d366;
+            border-radius: 50%;
+            padding: 10px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .whatsapp-icon:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-4px);
+            }
+        }
+
+        @media (max-width: 900px) {
+            .policy-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .toc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-main {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .main-navigation ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .policy-section {
+                padding: 30px 22px;
+            }
+
+            .footer-columns {
+                grid-template-columns: 1fr;
+            }
+        }
+    
+        /* Shared mobile navigation */
+        .mobile-menu-btn {
+            display: none;
+        }
+        @media (max-width: 768px) {
+            .header-content,
+            .header-main {
+                position: relative;
+                flex-direction: row !important;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+            }
+
+            .logo,
+            .site-logo {
+                max-height: 58px;
+            }
+
+            .mobile-menu-btn {
+                display: inline-flex !important;
+                align-items: center;
+                justify-content: center;
+                width: 44px;
+                height: 44px;
+                border: 1px solid #d8e0ea;
+                border-radius: 6px;
+                background: #fff;
+                color: #0E2D52;
+                font-size: 1.6rem;
+                line-height: 1;
+                cursor: pointer;
+                z-index: 1001;
+            }
+
+            .main-nav,
+            .main-navigation {
+                position: fixed;
+                top: 0;
+                right: -82vw;
+                width: min(82vw, 320px);
+                height: 100vh;
+                background: #fff;
+                box-shadow: -8px 0 24px rgba(14, 45, 82, 0.16);
+                padding: 92px 24px 28px;
+                transition: right 0.3s ease;
+                z-index: 1000;
+                overflow-y: auto;
+            }
+
+            .main-nav.active,
+            .main-navigation.active {
+                right: 0;
+            }
+
+            .main-nav ul,
+            .main-navigation ul {
+                display: flex;
+                flex-direction: column !important;
+                align-items: stretch;
+                justify-content: flex-start;
+                gap: 0;
+                flex-wrap: nowrap !important;
+                list-style: none;
+            }
+
+            .main-nav li,
+            .main-navigation li {
+                width: 100%;
+            }
+
+            .main-nav a,
+            .main-navigation a {
+                display: block;
+                padding: 15px 0;
+                border-bottom: 1px solid #edf1f5;
+                color: #24384f;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- WhatsApp Float -->
+    <div id="whatsapp-container">
+        <div class="whatsapp-ceveryout">
+            <span>Send a message</span>
+            <div class="arrow-right"></div>
+        </div>
+        <a href="https://api.whatsapp.com/send/?phone=%2B14435297329&text&type=phone_number&app_absent=0"
+            target="_blank" title="Message Nova Nest Care on WhatsApp">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp messaging icon"
+                class="whatsapp-icon">
+        </a>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-top-bar">
+            <div class="page-container" style="font-weight:500;">
+                Questions? Cevery: <a href="tel:+14435297329">+1 (443) 529-7329</a>
+            </div>
+        </div>
+        <div class="page-container header-main">
+            <a href="index.html"><img src="./final.png" alt="Nova Nest Care logo" class="site-logo"></a>
+            <button class="mobile-menu-btn" id="menuToggle" type="button" aria-label="Open or close site navigation">☰</button>
+            <nav class="main-navigation" id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="prescription.html">Upload Prescription</a></li>
+                    <li><a href="about.html">About Nova Nest Care</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="page-hero">
+        <div class="page-container">
+            <h1 class="hero-title">Terms &amp; Conditions</h1>
+            <p class="hero-subtitle">Please read these Terms and Conditions carefully before using our website and
+                services. By accessing or using our platform, you agree to be bound by these terms.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="page-container">
+        <div class="policy-wrapper">
+
+            <!-- Sidebar TOC -->
+            <aside class="toc-sidebar">
+                <div class="toc-title">Sections</div>
+                <ul class="toc-list">
+                    <li><a href="#acceptance">1. Acceptance of Terms</a></li>
+                    <li><a href="#services">2. Services &amp; Products</a></li>
+                    <li><a href="#medical">3. Medical Necessity</a></li>
+                    <li><a href="#orders">4. Orders &amp; Pricing</a></li>
+                    <li><a href="#insurance">5. Insurance &amp; Billing</a></li>
+                    <li><a href="#intellectual">6. Intellectual Property</a></li>
+                    <li><a href="#privacy">7. Privacy &amp; HIPAA</a></li>
+                    <li><a href="#disclaimer">8. Disclaimer of Warranties</a></li>
+                    <li><a href="#liability">9. Limitation of Liability</a></li>
+                    <li><a href="#changes">10. Changes to Terms</a></li>
+                    <li><a href="#governing">11. Governing Law</a></li>
+                    <li><a href="#contact-section">12. Contact Us</a></li>
+                </ul>
+                <div class="last-updated">Updated: August 2026</div>
+            </aside>
+
+            <!-- Policy Sections -->
+            <div class="policy-content">
+
+                <div class="policy-section" id="acceptance">
+                    <h2>1. Acceptance of Terms</h2>
+                    <p>Welcome to Nova Nest Care ("Company," "we," "us," or "our"). By accessing or using our website, placing an order, or engaging with any of our services, you
+                        ("Patient," "Customer," or "User") acknowledge that you have read, understood, and agree to be
+                        bound by these Terms and Conditions.
+                    </p>
+                    <p>If you do not agree to these terms in their entirety, you must discontinue use of our website and
+                        services immediately. These Terms constitute a legeveryy binding agreement between you and
+                        Nova Nest Care.</p>
+                    <div class="highlight-box">These Terms apply to every visitors, patients, healthcare providers, and
+                        any other persons who access or use our website and services.</div>
+                </div>
+
+                <div class="policy-section" id="services">
+                    <h2>2. Services &amp; Products</h2>
+                    <p>Nova Nest Care is a U.S.-based Durable Medical Equipment (DME) supplier specializing in orthopedic
+                        braces and support devices, including but not limited to:</p>
+                    <ul>
+                        <li>Back braces and lumbar supports</li>
+                        <li>Knee braces and joint support devices</li>
+                        <li>Extremity braces (shoulder, elbow, wrist, ankle, and foot)</li>
+                        <li>Mobility aids and therapy equipment</li>
+                        <li>DVT Compression Support prevention devices</li>
+                    </ul>
+                    <p>All products are subject to availability. We reserve the right to modify, discontinue, or
+                        substitute any product or service at any time without prior notice. Product images displayed on
+                        our website are for illustrative purposes and the actual product received may vary slightly in
+                        appearance.</p>
+                </div>
+
+                <div class="policy-section" id="medical">
+                    <h2>3. Medical Necessity &amp; Physician Authorization</h2>
+                    <p>As a DME supplier operating in compliance with Medicare, Medicaid, and private insurance
+                        guidelines, <strong>every orders may require a valid physician prescription and documentation of
+                            medical necessity</strong> before the order can be approved for fulfillment.</p>
+                    <p>When you submit an order request or prescription, you confirm that:</p>
+                    <ul>
+                        <li>The details you provide are complete and accurate to the best of your knowledge.</li>
+                        <li>A licensed healthcare professional has recommended or prescribed the requested product when required.</li>
+                        <li>The equipment request is for the patient identified in the submitted information.</li>
+                    </ul>
+                    <p>Nova Nest Care is not a medical provider and does not offer medical advice, diagnosis, or
+                        treatment. Always consult a qualified healthcare professional for medical guidance.</p>
+                </div>
+
+                <div class="policy-section" id="orders">
+                    <h2>4. Orders &amp; Pricing</h2>
+                    <p>Placing an order on our website or over the phone constitutes an offer to purchase. Orders are
+                        not confirmed until we have verified insurance eligibility, medical documentation, and product
+                        availability. We reserve the right to refuse or cancel any order at our discretion.</p>
+                    <p>Prices listed are subject to change without notice. The final price you pay may vary depending on
+                        your insurance coverage, applicable co-pays, deductibles, and any applicable taxes. We will
+                        communicate any cost to you prior to processing your order.</p>
+                    <p>In the event of a pricing error on our website, we reserve the right to cancel orders placed at
+                        an incorrect price and notify you accordingly.</p>
+                </div>
+
+                <div class="policy-section" id="insurance">
+                    <h2>5. Insurance &amp; Billing</h2>
+                    <p>Nova Nest Care accepts most major insurance plans, including Medicare, Medicaid, workers'
+                        compensation, no-fault insurance, and private insurance. Our team handles prior authorizations
+                        and paperwork on your behalf; however, you remain responsible for providing accurate and
+                        complete insurance information.</p>
+                    <p>Any amounts not covered by your insurance plan including co-pays, co-insurance, or deductibles
+                        â€” are the patient's responsibility and must be paid prior to or at the time of delivery unless
+                        other arrangements have been made in writing.</p>
+                    <p>Submission of false or misleading information for the purpose of obtaining insurance
+                        reimbursement is illegal and may result in criminal penalties. Nova Nest Care fully cooperates
+                        with law enforcement and regulatory agencies in cases of suspected fraud.</p>
+                </div>
+
+                <div class="policy-section" id="intellectual">
+                    <h2>6. Intellectual Property</h2>
+                    <p>All content on this website, including but not limited to text, graphics, logos, images, and
+                        software, is the property of Nova Nest Care or its content licensors and is protected by United
+                        States and international intellectual property laws.</p>
+                    <p>You may not reproduce, distribute, modify, create derivative works from, or commercieveryy exploit
+                        any content from this site without express written permission issued by Nova Nest Care.</p>
+                </div>
+
+                <div class="policy-section" id="privacy">
+                    <h2>7. Privacy &amp; HIPAA Compliance</h2>
+                    <p>Nova Nest Care is committed to protecting your personal health information in full compliance with
+                        the Health Insurance Portability and Accountability Act (HIPAA). All protected health
+                        information (PHI) collected through our website or by our staff is handled with the highest
+                        standards of confidentiality and security.</p>
+                    <p>For more detail about information collection, use, and safeguards, please read our <a
+                            href="privacy-policy.html" style="color:#0E2D52; font-weight:600;">Privacy Policy</a>. By
+                        using our services, you consent to the data practices described therein.</p>
+                </div>
+
+                <div class="policy-section" id="disclaimer">
+                    <h2>8. Disclaimer of Warranties</h2>
+                    <p>Our website and services are provided on an "as is" and "as available" basis without any
+                        warranties of any kind, either express or implied, including but not limited to implied
+                        warranties of merchantability, fitness for a particular purpose, or non-infringement.</p>
+                    <p>We do not warrant that the website will be uninterrupted, error-free, or free of viruses or other
+                        harmful components. We do not guarantee the accuracy or completeness of any information on the
+                        website.</p>
+                </div>
+
+                <div class="policy-section" id="liability">
+                    <h2>9. Limitation of Liability</h2>
+                    <p>To the fullest extent permitted by applicable law, Nova Nest Care, its officers, directors,
+                        employees, and agents shevery not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of, or inability to use, our website or services
+                        even if we have been advised of the possibility of such damages.</p>
+                    <p>Our total liability to you for any claim arising out of or relating to these Terms shevery not
+                        exceed the amount paid by you for the specific product or service giving rise to the claim.</p>
+                </div>
+
+                <div class="policy-section" id="changes">
+                    <h2>10. Changes to Terms</h2>
+                    <p>We reserve the right to update or modify these Terms and Conditions at any time. Changes will be
+                        effective immediately upon posting to the website. Your continued use of the website or services
+                        following any changes constitutes your acceptance of the revised Terms.</p>
+                    <p>We encourage you to review this page periodiceveryy. The "Last Updated" date at the top of this
+                        page indicates when the most recent revisions were made.</p>
+                </div>
+
+                <div class="policy-section" id="governing">
+                    <h2>11. Governing Law</h2>
+                    <p>These Terms and Conditions are governed by and construed in accordance with the laws of the State
+                        of <strong>Maryland</strong>, without regard to its conflict of law provisions. Any disputes
+                        arising under these Terms shevery be subject to the exclusive jurisdiction of the state and
+                        federal courts located in Denton County, Maryland.</p>
+                </div>
+
+                <div class="policy-section" id="contact-section">
+                    <h2>12. Contact Us</h2>
+                    <p>For questions about these terms, contact Nova Nest Care:
+                    </p>
+                    <ul>
+                        <li><strong>Company:</strong> Nova Nest Care</li>
+                        <li><strong>Address:</strong> 849 Fairmount Ave Suite 200 T16 Towson MD</li>
+                        <li><strong>Phone:</strong> <a href="tel:+14435297329" style="color:#0E2D52;">+1 (443) 529-7329</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:support@novanestcare.com"
+                                style="color:#0E2D52;">support@novanestcare.com</a></li>
+                        <li><strong>Website:</strong> <a href="https://www.novanestcare.com"
+                                style="color:#0E2D52;">www.novanestcare.com</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="page-container">
+            <div class="footer-columns">
+                <div>
+                    <h3 class="footer-title">About Nova Nest Care</h3>
+                    <p>Nova Nest Care helps patients access orthopedic supports, mobility products, and service guidance from one attentive team.</p> <br>
+                    <p>Trusted provider of high-quality medical braces and supplies. We offer reliable solutions to
+                        support your health and wellness needs.</p>
+                </div>
+                <div>
+                    <h3 class="footer-title">Site Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="prescription.html">Upload Prescription</a></li>
+                        <li><a href="about.html">About Nova Nest Care</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Policies</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms-and-condition.html">Terms &amp; Conditions</a></li>
+                        <li><a href="refund-and-return-policy.html">Refund &amp; Return Policy</a></li>
+                        <li><a href="shipping-policy.html">Shipping and Delivery Policy</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Reach Nova Nest Care</h3>
+                    <p>
+                        <strong>Address:</strong> 849 Fairmount Ave Suite 200 T16 Towson MD<br><br>
+                        <strong>Phone:</strong> <a href="tel:+14435297329" style="color:white; text-decoration:none;">+1 (443) 529-7329</a><br><br>
+                        <strong>Email:</strong> <a href="mailto:support@novanestcare.com"
+                            style="color:white; text-decoration:none;">support@novanestcare.com</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nova Nest Care. All Rights Reserved.
+                    <a href="privacy-policy.html">Privacy Policy</a> |
+                    <a href="terms-and-condition.html">Terms &amp; Conditions</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared mobile menu script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuToggle = document.getElementById('menuToggle');
+            const mainNav = document.getElementById('mainNav');
+
+            if (!menuToggle || !mainNav) return;
+
+            menuToggle.addEventListener('click', function () {
+                mainNav.classList.toggle('active');
+            });
+
+            document.addEventListener('click', function (event) {
+                if (!mainNav.contains(event.target) && !menuToggle.contains(event.target)) {
+                    mainNav.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
+
+
+

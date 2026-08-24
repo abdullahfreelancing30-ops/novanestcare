@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Nova Nest Care | Patient-Focused Medical Equipment</title>
+    <link rel="shortcut icon" href="./favrb.png" type="image/png">
+    <meta name="description" content="Meet Nova Nest Care, a patient-focused medical equipment supplier helping people access braces, mobility aids, and insurance support.">
+
+    <!-- Original CSS -->
+    <style>
+        /* Reset & Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Container */
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .site-header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-top-bar {
+            background: #0E2D52;
+            color: white;
+            padding: 8px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .header-top-bar a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .header-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .site-logo {
+            height: 75px;
+        }
+
+        .main-navigation ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .main-navigation a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            padding: 5px 0;
+            transition: color 0.3s;
+        }
+
+        .main-navigation a:hover {
+            color: #0E2D52;
+        }
+
+        /* Hero Section */
+        .about-hero {
+            position: relative;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+                url('amain.jpg') center/cover no-repeat;
+            color: white;
+            padding: 140px 0;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* Main Content Sections */
+        .content-section {
+            background: white;
+            border-radius: 10px;
+            padding: 60px;
+            margin: 40px 0;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .section-title {
+            color: #0E2D52;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #0E2D52;
+        }
+
+        .section-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+        /* Mission Section */
+        .mission-section {
+            display: grid;
+            gap: 50px;
+            align-items: center;
+            text-align: center;
+        }
+
+        .mission-text {
+            padding-right: 20px;
+        }
+
+        .mission-image-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .mission-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Values Section */
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .value-card {
+            background: #f0f7ff;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .value-icon {
+            font-size: 2.5rem;
+            color: #0E2D52;
+            margin-bottom: 15px;
+        }
+
+        .value-title {
+            color: #0E2D52;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 60px 0 20px;
+            margin-top: 20px;
+        }
+
+        .footer-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-title {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #bdc3c7;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #34495e;
+            color: #95a5a6;
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom a {
+            color: #bdc3c7;
+            text-decoration: none;
+        }
+
+        .footer-bottom a:hover {
+            color: white;
+        }
+
+
+
+        /* WhatsApp Float */
+        #whatsapp-container {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .whatsapp-ceveryout {
+            display: flex;
+            align-items: center;
+            background: white;
+            color: #25d366;
+            font-weight: 600;
+            font-size: 15px;
+            border-radius: 30px;
+            padding: 6px 14px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            animation: bounce 2.5s infinite;
+        }
+
+        .arrow-right {
+            width: 0;
+            height: 0;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+            border-left: 10px solid white;
+            margin-left: 6px;
+        }
+
+        .whatsapp-icon {
+            width: 55px;
+            height: 55px;
+            background: #25d366;
+            border-radius: 50%;
+            padding: 10px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .whatsapp-icon:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-4px);
+            }
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .header-main {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .main-navigation ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .content-section {
+                padding: 30px;
+            }
+
+            .mission-section {
+                grid-template-columns: 1fr;
+            }
+
+            .mission-image-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-columns {
+                grid-template-columns: 1fr;
+            }
+
+            .whatsapp-ceveryout {
+                font-size: 13px;
+                padding: 5px 10px;
+            }
+
+            .whatsapp-icon {
+                width: 45px;
+                height: 45px;
+            }
+        }
+
+        /* Shared mobile navigation */
+        .mobile-menu-btn {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+
+            .header-content,
+            .header-main {
+                position: relative;
+                flex-direction: row !important;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+            }
+
+            .logo,
+            .site-logo {
+                max-height: 58px;
+            }
+
+            .mobile-menu-btn {
+                display: inline-flex !important;
+                align-items: center;
+                justify-content: center;
+                width: 44px;
+                height: 44px;
+                border: 1px solid #d8e0ea;
+                border-radius: 6px;
+                background: #fff;
+                color: #0E2D52;
+                font-size: 1.6rem;
+                line-height: 1;
+                cursor: pointer;
+                z-index: 1001;
+            }
+
+            .main-nav,
+            .main-navigation {
+                position: fixed;
+                top: 0;
+                right: -82vw;
+                width: min(82vw, 320px);
+                height: 100vh;
+                background: #fff;
+                box-shadow: -8px 0 24px rgba(14, 45, 82, 0.16);
+                padding: 92px 24px 28px;
+                transition: right 0.3s ease;
+                z-index: 1000;
+                overflow-y: auto;
+            }
+
+            .main-nav.active,
+            .main-navigation.active {
+                right: 0;
+            }
+
+            .main-nav ul,
+            .main-navigation ul {
+                display: flex;
+                flex-direction: column !important;
+                align-items: stretch;
+                justify-content: flex-start;
+                gap: 0;
+                flex-wrap: nowrap !important;
+                list-style: none;
+            }
+
+            .main-nav li,
+            .main-navigation li {
+                width: 100%;
+            }
+
+            .main-nav a,
+            .main-navigation a {
+                display: block;
+                padding: 15px 0;
+                border-bottom: 1px solid #edf1f5;
+                color: #24384f;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- WhatsApp Float -->
+    <div id="whatsapp-container">
+        <div class="whatsapp-ceveryout">
+            <span class="whatsapp-text">Send a message</span>
+            <div class="arrow-right"></div>
+        </div>
+        <a href="https://api.whatsapp.com/send/?phone=%2B14435297329&text&type=phone_number&app_absent=0"
+            target="_blank" title="Message Nova Nest Care on WhatsApp">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp messaging icon"
+                class="whatsapp-icon">
+        </a>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-top-bar">
+            <div class="page-container" style="font-weight: 500;">
+                Questions? Cevery: <a href="tel:+14435297329" style="text-decoration: none;">+1 (443) 529-7329</a>
+            </div>
+        </div>
+        <div class="page-container header-main">
+            <a href="index.html">
+                <img src="./final.png" alt="Nova Nest Care logo" class="site-logo">
+            </a>
+            <button class="mobile-menu-btn" id="menuToggle" type="button" aria-label="Open or close site navigation">☰</button>
+            <nav class="main-navigation" id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="prescription.html">Upload Prescription</a></li>
+                    <li><a href="about.html" style="color: #0E2D52;">About Nova Nest Care</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="page-container hero-content">
+            <h1 class="hero-title">Care Built Around Better Support</h1>
+            <p class="hero-subtitle">
+                Nova Nest Care is a U.S.-based durable medical equipment (DME) supplier providing orthopedic braces and
+                support devices. We work with healthcare providers and patients to deliver mediceveryy necessary
+                equipment, including back, knee, and extremity braces. Our goal is to improve patient mobility and
+                recovery through high-quality, physician-prescribed products.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="page-container">
+        <!-- Mission Section -->
+        <section class="content-section mission-section">
+            <div class="mission-text">
+                <h2 class="section-title">Our Purpose</h2>
+                <p class="section-text">
+                    We aim to empower patients with access to reliable, affordable, and mediceveryy approved
+                    equipment that supports their recovery, mobility, and independence.
+                </p>
+                <p class="section-text">
+                    At Nova Nest Care, we believe that quality medical supplies should be accessible to everyone.
+                    That's why we work with Medicare, Medicaid, private insurance, and other providers to
+                    ensure our patients receive the support they need without unnecessary financial burden.
+                </p>
+                <p class="section-text">
+                    Our commitment extends beyond products â€“ we provide personalized service,
+                    clear communication, and ongoing support throughout your healthcare journey.
+                </p>
+            </div>
+            <!-- <div class="mission-image-grid">
+                <img src="amain.jpg" alt="Nova Nest Care support products arranged for patient care" class="mission-img">
+                <img src="hipaa.jpg" alt="Secure patient support and healthcare privacy illustration" class="mission-img">
+            </div> -->
+        </section>
+
+        <!-- Values Section -->
+        <section class="content-section">
+            <h2 class="section-title">What Guides Us</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3 class="value-title">Reliable Equipment</h3>
+                    <p>We prioritize dependable support products selected for fit, stability, and appropriate use.</p>
+                </div>
+                <!-- <div class="value-card">
+                    <div class="value-icon">ðŸ¤</div>
+                    <h3 class="value-title">Patient Focus</h3>
+                    <p>Every decision we make centers on improving patient outcomes and quality of life.</p>
+                </div> -->
+                <div class="value-card">
+                    <h3 class="value-title">Respectful Privacy</h3>
+                    <p>We handle patient information with privacy-focused processes and secure communication practices.</p>
+                </div>
+                <div class="value-card">
+                    <h3 class="value-title">Clear Help</h3>
+                    <p>Our team explains next steps plainly, whether you are uploading a prescription or checking an order.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="content-section">
+            <h2 class="section-title">Equipment We Coordinate</h2>
+            <p class="section-text">
+                Nova Nest Care coordinates a focused range of support products, including:
+            </p>
+            <ul style="list-style-type: none; padding-left: 20px;">
+                <li style="padding: 10px 0; font-size: 1.1rem; color: #444;">
+                    Back braces and lumbar supports
+                </li>
+                <li style="padding: 10px 0; font-size: 1.1rem; color: #444;">
+                    Knee braces and joint supports
+                </li>
+                <li style="padding: 10px 0; font-size: 1.1rem; color: #444;">
+                    Extremity braces (shoulder, elbow, wrist, ankle, foot)
+                </li>
+                <li style="padding: 10px 0; font-size: 1.1rem; color: #444;">
+                    Mobility aids and therapy equipment
+                </li>
+                <li style="padding: 10px 0; font-size: 1.1rem; color: #444;">
+                    DVT Compression Support prevention devices
+                </li>
+            </ul>
+            <p class="section-text" style="margin-top: 25px;">
+                We accept most major insurance plans including Medicare, Medicaid, workers' compensation,
+                no-fault insurance, and private insurance. Our team handles every the paperwork and prior
+                authorizations to make the process as smooth as possible for you.
+            </p>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="page-container">
+            <div class="footer-columns">
+                <div>
+                    <h3 class="footer-title">About Nova Nest Care</h3>
+                    <p>Nova Nest Care helps patients access orthopedic supports, mobility products, and service guidance from one attentive team.</p> <br>
+                    <p>Trusted provider of high-quality medical braces and supplies. We offer reliable solutions to
+                        support your health and wellness needs.</p>
+                </div>
+                <div>
+                    <h3 class="footer-title">Site Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="prescription.html">Upload Prescription</a></li>
+                        <li><a href="about.html">About Nova Nest Care</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Policies</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms-and-condition.html">Terms &amp; Conditions</a></li>
+                        <li><a href="refund-and-return-policy.html">Refund &amp; Return Policy</a></li>
+                        <li><a href="shipping-policy.html">Shipping and Delivery Policy</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Reach Nova Nest Care</h3>
+                    <p>
+                        <strong>Address:</strong> 849 Fairmount Ave Suite 200 T16 Towson MD<br><br>
+                        <strong>Phone:</strong> <a href="tel:+14435297329" style="color:white; text-decoration:none;">+1 (443) 529-7329</a><br><br>
+                        <strong>Email:</strong> <a href="mailto:support@novanestcare.com"
+                            style="color:white; text-decoration:none;">support@novanestcare.com</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nova Nest Care. All Rights Reserved.
+                    <a href="privacy-policy.html">Privacy Policy</a> |
+                    <a href="terms-and-condition.html">Terms &amp; Conditions</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript for mobile menu (optional enhancement) -->
+    <script>
+        // Optional: Add mobile menu toggle if needed
+        document.addEventListener('DOMContentLoaded', function () {
+            console.log('Nova Nest Care About Nova Nest Care page loaded');
+        });
+    </script>
+    <!-- Shared mobile menu script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuToggle = document.getElementById('menuToggle');
+            const mainNav = document.getElementById('mainNav');
+
+            if (!menuToggle || !mainNav) return;
+
+            menuToggle.addEventListener('click', function () {
+                mainNav.classList.toggle('active');
+            });
+
+            document.addEventListener('click', function (event) {
+                if (!mainNav.contains(event.target) && !menuToggle.contains(event.target)) {
+                    mainNav.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
